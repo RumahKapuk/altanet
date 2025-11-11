@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ALTA.NET — Pendaftaran WiFi Kampung</title>
+  <meta name="description" content="ALTA.NET — Layanan pendaftaran & pemasangan WiFi untuk rumah di kampung. Pasang awal Rp200.000, biaya bulanan Rp100.000. Hubungi kami via WhatsApp." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6fbff;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent1: #0ea5a4; /* teal */
+      --accent2: #0369a1; /* deep blue */
+      --glass: rgba(255,255,255,0.7);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#f0fbff 0%, #ffffff 100%);color:#0f172a;}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;gap:18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent1),var(--accent2));box-shadow:0 6px 20px rgba(2,6,23,0.08)}
+    .logo svg{width:40px;height:40px;fill:white}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:0;color:var(--muted);font-size:14px}
+
+    main{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:26px}
+    @media(max-width:900px){main{grid-template-columns:1fr;}}
+
+    .card{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+
+    .hero{display:flex;flex-direction:column;gap:14px}
+    .hero h2{margin:0;font-size:28px}
+    .hero p{margin:0;color:var(--muted)}
+
+    .features{display:flex;gap:12px;margin-top:12px}
+    .feat{flex:1;display:flex;gap:12px;align-items:center;padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(14,165,164,0.06), rgba(3,105,161,0.03))}
+    .feat svg{width:36px;height:36px}
+    .price{font-size:18px;font-weight:700}
+
+    .pricing{display:flex;gap:12px;margin-top:16px}
+    .price-card{flex:1;padding:16px;border-radius:10px;border:1px solid rgba(6,10,20,0.04);text-align:center}
+    .price-card small{display:block;color:var(--muted);margin-bottom:8px}
+    .cta{display:flex;gap:12px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white}
+    .btn-ws{background:#25D366;color:white}
+    .muted{color:var(--muted)}
+
+    form label{display:block;font-size:13px;margin-top:10px;color:var(--muted)}
+    form input, form textarea, form select{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid rgba(2,6,23,0.06);outline:none}
+    form input:focus, form textarea:focus{box-shadow:0 6px 18px rgba(3,105,161,0.08)}
+
+    .faq{margin-top:12px}
+    .faq h3{margin:0 0 8px 0}
+    .faq p{margin:6px 0;color:var(--muted)}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* subtle wifi background element */
+    .wifi-bg{position:fixed;right:-120px;top:20%;opacity:0.08;transform:rotate(-20deg);pointer-events:none}
+
+  </style>
+</head>
+<body>
+  <img class="wifi-bg" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='560' height='560'><g fill='none' stroke='%23000105' stroke-width='6'><path d='M280 400c0-6-116-110-116-152 0-64 52-116 116-116 64 0 116 52 116 116 0 42-116 146-116 152z' stroke-opacity='0.6'/><path d='M280 348c0-6-76-76-76-104 0-40 32-72 72-72s72 32 72 72c0 28-76 98-76 104z' stroke-opacity='0.5'/><circle cx='280' cy='280' r='10' fill='%23000105' /></g></svg>" alt="wifi" />
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <!-- wifi icon -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 18.5c.83 0 1.5-.67 1.5-1.5S12.83 15.5 12 15.5 10.5 16.17 10.5 17s.67 1.5 1.5 1.5zm5.66-2.41a7.5 7.5 0 00-11.32 0 1 1 0 01-1.41-1.41 9.5 9.5 0 0114.14 0 1 1 0 01-1.41 1.41zM19 8.5a13 13 0 00-14 0 1 1 0 01-1.42-1.41 15 15 0 0116.84 0A1 1 0 0019 8.5z"/></svg>
+        </div>
+        <div>
+          <h1>ALTA.NET</h1>
+          <p class="lead">WiFi bersama untuk satu kampung — pasang cepat, biaya terjangkau.</p>
+        </div>
+      </div>
+      <div style="margin-left:auto;display:flex;gap:10px;align-items:center">
+        <a class="btn btn-ws" href="https://wa.me/6285347256554" target="_blank" rel="noopener noreferrer">Hubungi WA</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card hero">
+          <h2>Internet untuk Semua Rumah di Kampung Anda</h2>
+          <p>ALTA.NET menyediakan layanan pemasangan dan langganan WiFi per rumah di area kampung. Cocok untuk kebutuhan belajar daring, kerja, streaming, dan komunikasi sehari-hari.</p>
+
+          <div class="features">
+            <div class="feat">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3C7.03 3 2.53 5.16 0 8.6l2.45 1.6C5.03 7.38 8.35 5.5 12 5.5s6.97 1.88 9.55 4.7L24 8.6C21.47 5.16 16.97 3 12 3zM12 10a6 6 0 00-6 6v1h12v-1a6 6 0 00-6-6z"/></svg>
+              <div>
+                <div style="font-weight:700">Terjangkau</div>
+                <div class="muted" style="font-size:13px">Pasang awal Rp200.000 / unit</div>
+              </div>
+            </div>
+
+            <div class="feat">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L4 5v6c0 5 3.58 9.74 8 11 4.42-1.26 8-6 8-11V5l-8-3z"/></svg>
+              <div>
+                <div style="font-weight:700">Langganan Rutin</div>
+                <div class="muted" style="font-size:13px">Biaya bulanan Rp100.000</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pricing">
+            <div class="price-card">
+              <small>Biaya Pasang (satu kali)</small>
+              <div class="price">Rp200.000 / unit</div>
+            </div>
+            <div class="price-card">
+              <small>Biaya Bulanan</small>
+              <div class="price">Rp100.000 / bulan</div>
+            </div>
+          </div>
+
+          <div style="margin-top:16px;display:flex;gap:12px;align-items:center">
+            <button class="btn btn-primary" onclick="scrollToForm()">Daftar Sekarang</button>
+            <a class="btn btn-ws" href="https://wa.me/6285347256554?text=Saya%20ingin%20daftar%20WiFi%20ALTA.NET%20untuk%20rumah%20saya" target="_blank" rel="noopener noreferrer">Hubungi WA</a>
+          </div>
+
+          <div class="faq">
+            <h3>Apa yang termasuk pemasangan?</h3>
+            <p class="muted">Pemasangan awal mencakup perangkat penerima (CPE) di atap atau dinding dan konfigurasi awal. Perangkat tambahan di dalam rumah bisa dikenakan biaya ekstra tergantung kebutuhan.</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3>Informasi Cepat</h3>
+          <ul style="margin:10px 0 0 18px;color:var(--muted)">
+            <li>Pasang awal: <strong>Rp200.000</strong> per unit</li>
+            <li>Biaya bulanan: <strong>Rp100.000</strong></li>
+            <li>Area layanan: Seluruh rumah di kampung (diskusikan jangkauan dengan tim kami)</li>
+            <li>Hubungi: <strong>WhatsApp</strong> — tombol di atas atau formulir pendaftaran</li>
+          </ul>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3 id="form-title">Formulir Pendaftaran</h3>
+          <p class="muted">Isi data berikut — setelah klik Kirim, kami akan menghubungi Anda via WhatsApp.</p>
+
+          <form id="register" onsubmit="handleSubmit(event)">
+            <label for="name">Nama Lengkap</label>
+            <input id="name" name="name" required placeholder="Contoh: Budi Santoso" />
+
+            <label for="address">Alamat (desa/RT/RW)</label>
+            <input id="address" name="address" required placeholder="Contoh: Dusun II, RT 03/RW 01" />
+
+            <label for="units">Jumlah Unit</label>
+            <select id="units" name="units">
+              <option value="1">1 unit</option>
+              <option value="2">2 unit</option>
+              <option value="3">3 unit</option>
+              <option value="4">4 unit</option>
+              <option value="5">5 unit</option>
+            </select>
+
+            <label for="note">Catatan (opsional)</label>
+            <textarea id="note" name="note" rows="3" placeholder="Contoh: Butuh pemasangan di atap rumah"></textarea>
+
+            <div style="margin-top:12px;display:flex;gap:8px">
+              <button type="submit" class="btn btn-primary">Kirim & Hubungi WA</button>
+              <a class="btn" href="https://wa.me/6285347256554" target="_blank" rel="noopener noreferrer">Chat WA Langsung</a>
+            </div>
+          </form>
+
+          <hr style="margin:16px 0;border:none;border-top:1px solid rgba(2,6,23,0.05)" />
+          <div style="font-size:13px;color:var(--muted)">
+            <strong>Total estimasi pasang:</strong> <span id="est">Rp200.000</span> (belum termasuk perangkat tambahan)
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px;text-align:center">
+          <h4 style="margin:0">Kenapa Pilih ALTA.NET?</h4>
+          <p class="muted">Fokus pada jangkauan kampung, dukungan cepat, dan harga terjangkau untuk setiap rumah.</p>
+          <a class="btn btn-ws" href="https://wa.me/6285347256554?text=Saya%20mau%20tanya%20tentang%20layanan%20ALTA.NET" target="_blank" rel="noopener noreferrer">Tanya via WA</a>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="muted">© ALTA.NET • Layanan WiFi Kampung — Untuk informasi lebih lanjut hubungi WhatsApp: <a href="https://wa.me/6285347256554" target="_blank" rel="noopener noreferrer">0853-4725-6554</a></div>
+    </footer>
+  </div>
+
+  <script>
+    function scrollToForm(){
+      document.getElementById('form-title').scrollIntoView({behavior:'smooth',block:'center'});
+    }
+
+    const unitsEl = document.getElementById('units');
+    const estEl = document.getElementById('est');
+    const PASANG = 200000;
+    const BULAN = 100000;
+
+    unitsEl.addEventListener('change', ()=>{
+      const u = parseInt(unitsEl.value,10)||1;
+      const total = PASANG * u;
+      estEl.textContent = total.toLocaleString('id-ID', {style:'currency',currency:'IDR',minimumFractionDigits:0});
+    });
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = encodeURIComponent(document.getElementById('name').value.trim());
+      const address = encodeURIComponent(document.getElementById('address').value.trim());
+      const units = encodeURIComponent(document.getElementById('units').value);
+      const note = encodeURIComponent(document.getElementById('note').value.trim());
+
+      const msg = `Halo%20ALTA.NET,%20saya%20${name}%20ingin%20mendaftar%20WiFi.%20Alamat:%20${address}.%20Jumlah%20unit:%20${units}.%20Catatan:%20${note}`;
+      const wa = `https://wa.me/6285347256554?text=${msg}`;
+      window.open(wa, '_blank');
+
+      // optionally clear form
+      // document.getElementById('register').reset();
+    }
+
+    // initialize estimate display
+    estEl.textContent = PASANG.toLocaleString('id-ID', {style:'currency',currency:'IDR',minimumFractionDigits:0});
+  </script>
+</body>
+</html>
